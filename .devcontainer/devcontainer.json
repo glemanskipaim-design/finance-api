@@ -1,0 +1,20 @@
+// GitHub Codespaces: roda o Banco Sentry inteiro no navegador, sem instalar nada.
+// No GitHub: botão "Code" → aba "Codespaces" → "Create codespace on main".
+// Ao criar, ele baixa o front (finance-ui) ao lado deste repositório e sobe banco, API e front.
+{
+  "name": "Banco Sentry",
+  "image": "mcr.microsoft.com/devcontainers/java:1-17-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": { "version": "24" },
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "postCreateCommand": "bash .devcontainer/preparar.sh",
+  "postStartCommand": "bash .devcontainer/iniciar.sh",
+  "forwardPorts": [4200],
+  "portsAttributes": {
+    "4200": { "label": "Banco Sentry", "onAutoForward": "openBrowser" }
+  },
+  "customizations": {
+    "codespaces": { "openFiles": [".devcontainer/LEIA-ME.md"] }
+  }
+}

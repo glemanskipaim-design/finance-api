@@ -3,6 +3,14 @@
 API REST de gestão financeira feita com **Quarkus 3** + **PostgreSQL**.
 O front-end (Angular) está no repositório **finance-ui**.
 
+## Rodar no navegador (GitHub Codespaces)
+
+[![Abrir no GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/glemanskipaim-design/finance-api?quickstart=1)
+
+Clique no botão (ou **Code → Codespaces → Create codespace on main**). O Codespace baixa também o
+**finance-ui** e sobe banco, API e front sozinho. Em 1 a 2 minutos, abra a aba **Ports** e clique na
+porta **4200 – Banco Sentry**. A configuração está em `.devcontainer/`.
+
 ## O que tem
 
 | Recurso | Endpoints (prefixo `/api`) |
